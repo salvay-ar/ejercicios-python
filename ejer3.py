@@ -18,7 +18,10 @@ elif op == "-":
 elif op == "x":
     res = a*b  
 elif op == "/":
-    res = a/b   
+    if b != 0:
+     res = a/b        
+    else:
+     print("Error: No se puede dividir por cero.")    
 else:
     print("Error: Seleccione una operación válida.")            
-print(f"{a}{op}{b} = {res:.3f}")     
+print(f"{a}{op}{b} = {res:.3f}")    
